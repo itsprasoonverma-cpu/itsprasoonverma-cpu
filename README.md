@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Local GIF uploaded directly to your repo so it never breaks -->
-  <video src="[./gemini_generated_video_ecd37dee.mp4](https://github.com/itsprasoonverma-cpu/itsprasoonverma-cpu/blob/main/gemini_generated_video_ecd37dee.mp4)" width="100%" alt="Naruto Banner" />
+  <img src="./naruto-banner.gif" width="100%" alt="Naruto Banner" />
 
   <br/><br/>
 
